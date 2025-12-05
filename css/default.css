@@ -1,0 +1,401 @@
+/* -------------------------------------------------------------------------- */
+/* FONTS & VARS                                                                */
+/* -------------------------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+
+:root {
+    --background: #EBEBEB;
+    --darkblue: #21272b;
+    --box: #21272bc9;
+    --lightblue: #1bb4e8;
+    --ocher: #c6b07f;
+    --footer: #CBCFD3;
+    --pagefont: 'Open Sans', sans-serif;
+    --danger: #e74c3c;
+    --danger-hover: #c0392b;
+}
+
+/* -------------------------------------------------------------------------- */
+/* RESET                                                                      */
+/* -------------------------------------------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background);
+    font-family: var(--pagefont);
+    color: #333;
+}
+
+/* -------------------------------------------------------------------------- */
+/* PAGE WRAPPER                                                               */
+/* -------------------------------------------------------------------------- */
+.page {
+    margin: 0 auto;
+    max-width: 1200px;
+    width: 95%;
+    background-color: #fff;
+    min-height: 100vh;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* -------------------------------------------------------------------------- */
+/* HEADER                                                                     */
+/* -------------------------------------------------------------------------- */
+header {
+    background-color: var(--darkblue);
+    height: 93px;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 5px;
+    position: fixed;
+    width: 100%;
+    max-width: 1200px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    top: 0;
+}
+
+#title {
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+
+#title img {
+    height: 60px;
+    margin-right: 15px;
+}
+
+.headtitle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.headtitle h1 {
+    color: var(--ocher);
+    font-size: 2.2em;
+    line-height: 0.9em;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+.headtitle h2 {
+    color: white;
+    font-size: 0.75em;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 2px;
+}
+
+/* -------------------------------------------------------------------------- */
+/* NAVIGATION                                                                 */
+/* -------------------------------------------------------------------------- */
+nav {
+    display: flex;
+    align-items: flex-end;
+    padding-right: 30px;
+    padding-bottom: 15px;
+}
+
+.navmenu {
+    list-style: none;
+    display: flex;
+}
+
+.navmenu li {
+    margin-left: 25px;
+}
+
+.navmenu a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 0.85em;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.navmenu a:hover {
+    color: var(--lightblue);
+}
+
+.accent {
+    color: var(--lightblue) !important;
+}
+
+/* -------------------------------------------------------------------------- */
+/* MAIN                                                                       */
+/* -------------------------------------------------------------------------- */
+main {
+    padding-top: 110px;
+    padding-bottom: 40px;
+}
+
+/* Títulos das páginas */
+.pagtitle {
+    position: relative;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    background-color: var(--darkblue);
+}
+
+.bgtitle {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: var(--box);
+}
+
+.pagtitle h2 {
+    position: relative;
+    color: white;
+    font-size: 2.2em;
+    text-transform: uppercase;
+    z-index: 1;
+    letter-spacing: 2px;
+    font-weight: 300;
+}
+
+/* -------------------------------------------------------------------------- */
+/* FORMS                                                                      */
+/* -------------------------------------------------------------------------- */
+form {
+    padding: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #fcfcfc;
+    border: 1px solid #eee;
+    border-radius: 5px;
+}
+
+.entry {
+    margin-bottom: 20px;
+}
+
+form label {
+    font: normal 700 0.8em var(--pagefont);
+    color: var(--ocher);
+    cursor: pointer;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    outline: 0;
+    border: 1px solid #ddd;
+    background-color: #fff;
+    font-family: var(--pagefont);
+    font-size: 1em;
+    transition: border 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--lightblue);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.btn {
+    background-color: var(--darkblue);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    font-family: var(--pagefont);
+    font-weight: bold;
+    text-transform: uppercase;
+    width: 100%;
+    transition: background-color 0.3s;
+    font-size: 0.9em;
+    letter-spacing: 1px;
+}
+
+.btn:hover {
+    background-color: var(--lightblue);
+}
+
+.login-section {
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+/* -------------------------------------------------------------------------- */
+/* TABELA DE MENSAGENS                                                        */
+/* -------------------------------------------------------------------------- */
+.mensagens-container {
+    padding: 0 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    table-layout: fixed;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 0.92em;
+    word-wrap: break-word;
+}
+
+td:nth-child(1) { width: 18%; }
+td:nth-child(2) { width: 22%; }
+td:nth-child(3) { width: 35%; }
+td:last-child   { width: 25%; }
+
+th {
+    background-color: var(--darkblue);
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.82em;
+    letter-spacing: 1px;
+}
+
+tr:hover {
+    background-color: #f8fcfd;
+}
+
+/* Status */
+.msg-negrito {
+    font-weight: 700;
+    color: #000;
+    background-color: #f9f9f9;
+    border-left: 4px solid var(--lightblue);
+}
+
+.msg-normal {
+    font-weight: 400;
+    color: #666;
+    border-left: 4px solid transparent;
+}
+
+/* Botões de Ação */
+.acoes {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.acoes button {
+    padding: 6px 10px;
+    cursor: pointer;
+    border: none;
+    color: white;
+    font-size: 0.75em;
+    border-radius: 3px;
+    transition: opacity 0.2s;
+}
+
+.acoes button:hover {
+    opacity: 0.85;
+}
+
+.btn-visualizar {
+    background-color: var(--lightblue);
+}
+
+.btn-excluir {
+    background-color: var(--danger);
+}
+
+#loading, #no-msg {
+    text-align: center;
+    padding: 30px;
+    color: #777;
+    font-style: italic;
+}
+
+/* -------------------------------------------------------------------------- */
+/* DESTINOS, ALUGUEL, TRIPULAÇÃO                                              */
+/* -------------------------------------------------------------------------- */
+
+.destination h2 {
+    color: white;
+    background-color: var(--box);
+    padding: 10px;
+    text-align: center;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.destination div {
+    display: flex;
+    margin-bottom: 40px;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.destination img {
+    max-width: 400px;
+    border: 5px solid white;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.destination p {
+    padding: 0 20px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.frota, .aluguel {
+    padding: 0 20px;
+}
+
+.aluguel div {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.aluguel img {
+    max-width: 100%;
+    margin: 10px 0;
+}
+
+.trip {
+    padding: 0 50px 40px;
+    line-height: 1.8em;
+    text-align: justify;
+}
+
+.trip p {
+    margin-bottom: 20px;
+    text-indent: 30px;
+}
+
+/* -------------------------------------------------------------------------- */
+/* FOOTER                                                                     */
+/* -------------------------------------------------------------------------- */
+footer {
+    background-color: var(--footer);
+    text-align: center;
+    padding: 25px;
+    color: var(--darkblue);
+    font-size: 0.9em;
+    border-top: 1px solid #bbb;
+}
